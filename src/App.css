@@ -36,3 +36,13 @@
     transform: rotate(360deg);
   }
 }
+
+
+
+.cardItems{
+  flex-basis: 23%;
+  margin: 1%;
+  background-color: #61dafb;
+  height: 200px;
+  color:antiquewhite
+}
